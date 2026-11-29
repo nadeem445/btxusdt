@@ -8,6 +8,6 @@ contract Library {
         pure
         returns (uint256)
     {
-        return a + b;
+        return a + b + 10;
     }
 }
